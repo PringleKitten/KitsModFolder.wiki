@@ -7,3 +7,6 @@ Hey so some info about some of the mechanics and junk.
 Lag in video songssssss ugggg -
 fix?
 Either remove them from mods/videos, or turn off fullscreen, or restart the song a couple times.
+
+# Downloading
+Every release says "Source Code.zip" but read the release name, it tells you whether it's a EXE, Mod Folder, or Source Code.
