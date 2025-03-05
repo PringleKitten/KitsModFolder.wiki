@@ -1,7 +1,7 @@
 # _**Downloading the right thing**_
 Every release says "Source Code.zip" but read the release name, it tells you whether it's a EXE, Mod Folder, or Source Code.
 
-## Mobile
+## Adding Mods to Mobile _Setup Process_
 ### Assuming you already installed and opened into the menu of the game
 
 - Install "Material Files" App
