@@ -41,5 +41,5 @@ App: https://play.google.com/store/apps/details?id=me.zhanghai.android.files&hl=
 **When Prompted, you MUST hit the letter on YOUR KEYBOARD that pops up on screen. Usually are random.**
 
 # _**I don't like videos?**_
-Go to mods/videos and just delete them all.
-Go to scripts/ and delete "videoSprite.lua" (Shouldn't need to but you can if there's weird stuff happening)
+- Go to mods/videos and just delete them all.
+- Go to scripts/ and delete "videoSprite.lua" (Shouldn't need to but you can if there's weird stuff happening)
