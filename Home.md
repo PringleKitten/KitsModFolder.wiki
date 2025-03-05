@@ -17,7 +17,7 @@ Every release says "Source Code.zip" but read the release name, it tells you whe
 
 App: https://play.google.com/store/apps/details?id=me.zhanghai.android.files&hl=en_US
 
-- Hit 3 lines on top left of that app.
+- Open the app and press the 3 Lines on the top left.
 
 - Press "Add storage..."
 
