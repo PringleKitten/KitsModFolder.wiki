@@ -1,17 +1,8 @@
-Hey so some info about some of the mechanics and junk.
-### Dodge/Jump
-**when prompted (using a red square on bottom of screen OR by hearing a coin sound), you must hit space as quick as possible. The timing for how fast you must hit is different based on what is given in the event**
-### Random letter pop up
-**When Prompted, you MUST hit the letter on YOUR KEYBOARD that pops up on screen. Usually are random.**
-
-Lag in video songssssss ugggg -
-fix?
-Either remove them from mods/videos, or turn off fullscreen, or restart the song a couple times.
-
-# Downloading
+# Downloading the right thing
 Every release says "Source Code.zip" but read the release name, it tells you whether it's a EXE, Mod Folder, or Source Code.
-# Mobile
-## Assuming you already installed and opened into the menu of the game
+
+## Mobile
+### Assuming you already installed and opened into the menu of the game
 
 - Install "Material Files" App
 
@@ -42,3 +33,13 @@ App: https://play.google.com/store/apps/details?id=me.zhanghai.android.files&hl=
 - Press the new folder that should have showed up when you Pressed "Use This Folder" (It may be named "files")
 
 - Select "mods" and paste in there.
+
+# Mechanics
+## Dodge/Jump
+**when prompted (using a red square on bottom of screen OR by hearing a coin sound), you must hit space as quick as possible. The timing for how fast you must hit is different based on what is given in the event**
+### Random letter pop up
+**When Prompted, you MUST hit the letter on YOUR KEYBOARD that pops up on screen. Usually are random.**
+
+# I don't like videos?
+Go to mods/videos and just delete them all.
+Go to scripts/ and delete "videoSprite.lua" (Shouldn't need to but you can if there's weird stuff happening)
