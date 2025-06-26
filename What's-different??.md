@@ -3,7 +3,7 @@ Score Changes:
 
 PracticeMode: Hit/10
 
-BotPlay: 0.1 per hit.
+BotPlay: 1 per hit.
 
 playbackRate: Very small multiplier.
 
