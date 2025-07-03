@@ -56,11 +56,11 @@ C:\Users\<YourUsername>\AppData\Local\Android\Sdk\ndk\{version}
 ## Java JDK Path:
 C:\Users\<YourUsername>\AppData\Local\Programs\Eclipse Adoptium\{version}
 
-## Run "mobile.bat" in "setup" folder.
-
 # Libraries
 ..Yeah about that.
 
 They removed all their libraries too.
 
 Soon I will upload the ones I am using but that may be a while as these are huge.
+
+## Run "mobile.bat" in "setup" folder.
