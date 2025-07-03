@@ -1,5 +1,9 @@
 Due to the leave of mcagabe/homu who originally made this mobile port and removed all their guides and pages, this is my take on all the things I could find for changeable settings using lua and such.
 
+# Camera
+"luaTpadCam"
+Useful for those who wanna try to hide or mess around with the pads.
+
 # General Control Functions
 'mobileC', Controls.instance.mobileC)
 
