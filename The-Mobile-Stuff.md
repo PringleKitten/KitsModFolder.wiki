@@ -1,7 +1,59 @@
 Due to the leave of mcagabe/homu who originally made this mobile port and removed all their guides and pages, this is my take on all the things I could find for changeable settings using lua and such.
 
 # General Control Functions
-## 'mobileC', Controls.instance.mobileC)
+'mobileC', Controls.instance.mobileC)
+
+"extraButtonPressed", (button:String)
+
+"extraButtonJustPressed", (button:String)
+
+"extraButtonJustReleased", (button:String)
+
+"extraButtonReleased", (button:String)
+
+"vibrate", (?duration:Int, ?period:Int)
+
+"addTouchPad", (DPadMode:String, ActionMode:String, ?addToCustomSubstate:Bool = false, ?posAtCustomSubstate:Int = -1)
+
+"removeTouchPad", ()
+
+"addTouchPadCamera", ()
+
+"touchPadJustPressed", function(button:Dynamic):Bool
+
+"touchPadPressed", function(button:Dynamic):Bool
+
+"touchPadJustReleased", function(button:Dynamic):Bool
+
+"touchPadReleased", function(button:Dynamic):Bool
+
+"touchJustPressed", TouchUtil.justPressed)
+
+"touchPressed", TouchUtil.pressed)
+
+"touchJustReleased", TouchUtil.justReleased)
+
+"touchReleased", TouchUtil.released)
+
+"touchPressedObject", function(object:String, ?camera:String):Bool
+
+"touchJustPressedObject", function(object:String, ?camera:String):Bool
+
+"touchJustReleasedObject", function(object:String, ?camera:String):Bool
+
+"touchReleasedObject", function(object:String, ?camera:String):Bool
+
+"touchPressedObjectComplex", function(object:String, ?camera:String):Bool
+
+"touchJustPressedObjectComplex", function(object:String, ?camera:String):Bool
+
+"touchJustReleasedObjectComplex", function(object:String, ?camera:String):Bool
+
+"touchReleasedObjectComplex", function(object:String, ?camera:String):Bool
+
+"touchOverlapsObject", function(object:String, ?camera:String):Bool
+
+"touchOverlapsObjectComplex", function(object:String, ?camera:String):Bool
 
 ## 'mobileControlsMode', getMobileControlsAsString())
 
@@ -38,58 +90,6 @@ return 'none';
 
 }
 
-## "extraButtonPressed", (button:String)
-
-## "extraButtonJustPressed", (button:String)
-
-## "extraButtonJustReleased", (button:String)
-
-## "extraButtonReleased", (button:String)
-
-## "vibrate", (?duration:Int, ?period:Int)
-
-## "addTouchPad", (DPadMode:String, ActionMode:String, ?addToCustomSubstate:Bool = false, ?posAtCustomSubstate:Int = -1)
-
-## "removeTouchPad", ()
-
-## "addTouchPadCamera", ()
-
-## "touchPadJustPressed", function(button:Dynamic):Bool
-
-## "touchPadPressed", function(button:Dynamic):Bool
-
-## "touchPadJustReleased", function(button:Dynamic):Bool
-
-## "touchPadReleased", function(button:Dynamic):Bool
-
-## "touchJustPressed", TouchUtil.justPressed)
-
-## "touchPressed", TouchUtil.pressed)
-
-## "touchJustReleased", TouchUtil.justReleased)
-
-## "touchReleased", TouchUtil.released)
-
-## "touchPressedObject", function(object:String, ?camera:String):Bool
-
-## "touchJustPressedObject", function(object:String, ?camera:String):Bool
-
-## "touchJustReleasedObject", function(object:String, ?camera:String):Bool
-
-## "touchReleasedObject", function(object:String, ?camera:String):Bool
-
-## "touchPressedObjectComplex", function(object:String, ?camera:String):Bool
-
-## "touchJustPressedObjectComplex", function(object:String, ?camera:String):Bool
-
-## "touchJustReleasedObjectComplex", function(object:String, ?camera:String):Bool
-
-## "touchReleasedObjectComplex", function(object:String, ?camera:String):Bool
-
-## "touchOverlapsObject", function(object:String, ?camera:String):Bool
-
-## "touchOverlapsObjectComplex", function(object:String, ?camera:String):Bool
-
 # Super Android Functions
 
 ## Not in-game / usable
@@ -125,6 +125,32 @@ Lua_helper.add_callback(lua, "isRooted", AndroidTools.isRooted())
 "getCurrentOrientation", () -> PsychJNI.getCurrentOrientationAsString())
 
 "minimizeWindow", () -> AndroidTools.minimizeWindow())
+
+"isScreenKeyboardShown", () -> PsychJNI.isScreenKeyboardShown());
+
+"clipboardHasText", () -> PsychJNI.clipboardHasText())
+
+"clipboardGetText", () -> PsychJNI.clipboardGetText())
+
+"manualBackButton", () -> PsychJNI.manualBackButton())
+
+### "clipboardSetText", function(?text:String):Void
+{
+
+if (text != null) return FunkinLua.luaTrace('clipboardSetText: No text specified.')
+
+PsychJNI.clipboardSetText(text)
+
+})
+
+### "setActivityTitle", function(text:String):Void
+{
+
+if (text != null) return FunkinLua.luaTrace('setActivityTitle: No text specified.');
+
+PsychJNI.setActivityTitle(text);
+
+})
 
 ### "showToast", function(text:String, ?duration:Int, ?xOffset:Int, ?yOffset:Int) /* , ?gravity:Int*/
 {
