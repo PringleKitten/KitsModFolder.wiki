@@ -140,7 +140,8 @@ Lua_helper.add_callback(lua, "isRooted", AndroidTools.isRooted())
 ### "clipboardSetText", function(?text:String):Void
 {
 
-if (text != null) return FunkinLua.luaTrace('clipboardSetText: No text specified.')
+if (text != null)
+ return FunkinLua.luaTrace('clipboardSetText: No text specified.')
 
 PsychJNI.clipboardSetText(text)
 
