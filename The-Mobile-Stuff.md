@@ -159,21 +159,13 @@ PsychJNI.setActivityTitle(text);
 ### "showToast", function(text:String, ?duration:Int, ?xOffset:Int, ?yOffset:Int) /* , ?gravity:Int*/
 {
 
-if (text == null)
+if (text == null) return FunkinLua.luaTrace('showToast: No text specified.');
 
-	return FunkinLua.luaTrace('showToast: No text specified.');
+else if (duration == null) return FunkinLua.luaTrace('showToast: No duration specified.');
 
-else if (duration == null)
+if (xOffset == null) xOffset = 0;
 
-	return FunkinLua.luaTrace('showToast: No duration specified.');
-
-if (xOffset == null)
-
-	xOffset = 0;
-
-if (yOffset == null)
-
-	yOffset = 0;
+if (yOffset == null) yOffset = 0;
 
 AndroidToast.makeText(text, duration, -1, xOffset, yOffset);
 
