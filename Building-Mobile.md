@@ -60,5 +60,7 @@ C:\Users\<YourUsername>\AppData\Local\Programs\Eclipse Adoptium\{version}
 
 # Libraries
 ..Yeah about that.
+
 They removed all their libraries too.
+
 Soon I will upload the ones I am using but that may be a while as these are huge.
