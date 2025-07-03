@@ -57,8 +57,6 @@ Due to the leave of mcagabe/homu who originally made this mobile port and remove
 
 ## 'mobileControlsMode', getMobileControlsAsString())
 
-This seems to be connected to:
-
 public static function getMobileControlsAsString():String
 {
 
