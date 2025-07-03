@@ -1,3 +1,9 @@
+# Install Haxe 4.3.2
+[Haxe Link](https://haxe.org/download/version/4.3.2/)
+
+# Install Git
+[Git Link](https://git-scm.com/downloads/)
+
 # Install Android Studio
 [Android Studio Link](https://developer.android.com/studio)
 
@@ -49,3 +55,5 @@ C:\Users\<YourUsername>\AppData\Local\Android\Sdk\ndk\{version}
 
 ## Java JDK Path:
 C:\Users\<YourUsername>\AppData\Local\Programs\Eclipse Adoptium\{version}
+
+## Run "mobile.bat" in "setup" folder.
