@@ -95,6 +95,14 @@ There's stuff in the Example Mods folder for y'all to mess around with anything 
 
 Entirely Overhauled Discord RPC.
 
+F11 does full-screen as well.
+
+Blank "None" Note-Splash option.
+
+Chart Editor access through Pause Menu.
+
+Pop-Up Option: Removes SICKS!! and Combo pop up.
+
 Offset can be -1000 to 1000.
 
 Limo stage layering fix.
