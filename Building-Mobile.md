@@ -57,11 +57,9 @@ C:\Users\<YourUsername>\AppData\Local\Android\Sdk\ndk\{version}
 C:\Users\<YourUsername>\AppData\Local\Programs\Eclipse Adoptium\{version}
 
 ## Libraries
-..Yeah about that.
+[Download](https://github.com/PringleKitten/MobileLibraries/archive/refs/heads/main.zip)
 
-They removed all their libraries too.
-
-Soon I will upload the ones I am using but that may be a while as these are huge.
+Extract the .haxelib folder into your FNF Source directory
 
 ## Run "mobile.bat" in "setup" folder.
 
