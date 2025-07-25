@@ -1,3 +1,8 @@
+# HEY!!
+I may not update the APK all the time for just a Mods Folder update due to how lengthy it is to re-compile mobile.
+
+This will guide you to downloading my mods folder (or even other mods) if I do not update the APK link.
+
 # _**Downloading the right thing**_
 Every release says "Source Code.zip" but read the release name, it tells you whether it's a EXE, Mod Folder, or Source Code.
 
