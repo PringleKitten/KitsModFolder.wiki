@@ -64,8 +64,6 @@ C:\Users\<YourUsername>\AppData\Local\Programs\Eclipse Adoptium\{version}
 
 Extract the .haxelib folder into your FNF Source directory
 
-## Run "mobile.bat" in "setup" folder.
-
 ## Create the Build
 Open a terminal in the entire game directory
 
