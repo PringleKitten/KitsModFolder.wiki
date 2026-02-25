@@ -58,7 +58,9 @@ C:\Users\<YourUsername>\AppData\Local\Android\Sdk\ndk\{version}
 
 ## Java JDK Path:
 C:\Users\<YourUsername>\AppData\Local\Programs\Eclipse Adoptium\{version}
+
 - or
+
 C:\Program Files\Eclipse Adoptium\{version}
 
 ## Libraries
