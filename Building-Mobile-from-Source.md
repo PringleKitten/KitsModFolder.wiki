@@ -1,6 +1,3 @@
-# Mobile Func Issues
-The original creator of the mobile port hasn't worked on the Psych Mobile in a while and still has yet to give me exact details on what's wrong with mobile functions not working (The things that let you vibrate it and whatnot)
-
 # Install Haxe 4.3.7
 [Haxe Link](https://haxe.org/download/version/4.3.7/)
 
