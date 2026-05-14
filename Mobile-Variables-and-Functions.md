@@ -123,70 +123,41 @@ Lua_helper.add_callback(lua, "isRooted", AndroidTools.isRooted())
 
 ### "clipboardSetText", function(?text:String):Void
 {
-
 if (text != null)
  return FunkinLua.luaTrace('clipboardSetText: No text specified.')
-
 PsychJNI.clipboardSetText(text)
-
 })
 
 ### "setActivityTitle", function(text:String):Void
 {
-
 if (text != null) return FunkinLua.luaTrace('setActivityTitle: No text specified.');
-
 PsychJNI.setActivityTitle(text);
-
 })
 
 ### "showToast", function(text:String, ?duration:Int, ?xOffset:Int, ?yOffset:Int) /* , ?gravity:Int*/
 {
-
 if (text == null) return FunkinLua.luaTrace('showToast: No text specified.');
-
 else if (duration == null) return FunkinLua.luaTrace('showToast: No duration specified.');
-
 if (xOffset == null) xOffset = 0;
-
 if (yOffset == null) yOffset = 0;
-
 AndroidToast.makeText(text, duration, -1, xOffset, yOffset);
-
 }
 
 ### "setOrientation", function(?hint:String):Void
-
 {
-
 switch (hint.toLowerCase())
-
 {
-
 case 'portrait':
-
 hint = 'Portrait';
-
 case 'portraitupsidedown' | 'upsidedownportrait' | 'upsidedown':
-
 hint = 'PortraitUpsideDown';
-
 case 'landscapeleft' | 'leftlandscape':
-
 hint = 'LandscapeLeft';
-
 case 'landscaperight' | 'rightlandscape' | 'landscape':
-
 hint = 'LandscapeRight';
-
 default:
-
 hint = null;
-
 }
-
 if (hint == null) return FunkinLua.luaTrace('setOrientation: No orientation specified.');
-
 PsychJNI.setOrientation(FlxG.stage.stageWidth, FlxG.stage.stageHeight, false, hint);
-
 }
