@@ -110,7 +110,7 @@ Limo stage layering fix.
 Based on Psych Engine 1.0.4 -- All libraries are the same.
 
 # Libraries (Even though you can just run the windows.bat in setup folder.)
-First install [Haxe 4.3.2](https://haxe.org/download/version/4.3.2/) First
+First install [Haxe 4.3.7](https://haxe.org/download/version/4.3.7/) First
 
 Then install [Git](https://git-scm.com/downloads)
 
