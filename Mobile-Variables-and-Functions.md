@@ -61,36 +61,20 @@ Useful for those who wanna try to hide or mess around with the pads.
 
 ## 'mobileControlsMode', getMobileControlsAsString())
 
-public static function getMobileControlsAsString():String
-
-{
-
+public static function getMobileControlsAsString():String {
 switch (MobileData.mode)
-
 {
-
 case 0:
-
 return 'left';
-
 case 1:
-
 return 'right';
-
 case 2:
-
 return 'custom';
-
 case 3:
-
 return 'hitbox';
-
 default:
-
 return 'none';
-
 }
-
 }
 
 # Super Android Functions
