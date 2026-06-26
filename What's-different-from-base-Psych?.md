@@ -40,6 +40,16 @@ Camera zooms quicker, like Kade Engine when you had High FPS.
 
 Just like there's a "defaultCamZoom" there is now a "defaultCamUIZoom".
 
+# Dodge/Jump
+when prompted (using a red square on bottom of screen OR by hearing a coin sound), you must hit space as quick as possible. The timing for how fast you must hit is different based on what is given in the event
+
+# Random letter pop up
+When Prompted, you MUST hit the letter on YOUR KEYBOARD that pops up on screen. Usually are random.
+
+# I don't like videos?
+Go to mods/videos and just delete them all.
+Go to scripts/ and delete "videoSprite.lua" (Shouldn't need to but you can if there's weird stuff happening)
+
 # Scripters! Read!
 There are new lua properties!!
 
