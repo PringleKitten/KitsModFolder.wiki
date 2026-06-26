@@ -23,19 +23,10 @@ It is multiple option states friendly now.
 
 You'll see what I mean or you can just look at the Gamebanana pictures.
 
-# Osu Sustain Releases... (WIP)
-This is a setting in options.
-
-Pretty much what it says. But if you don't know what that means:
-
-In Osu!Mania you are required to release a hold note on time at the end of it's hold. You are allowed to be late or early, but it's just like hitting a note early/late. And if you don't let go, you miss.
-
-This is not working right now. If you know what you're doing make a fork and try to make a fix for me. Thanks!
-
-# There are TWO new cameras
+# There are THREE new cameras
 This was for more functionality and allowing players to have more control over their visuals.
 
-- "camOne" and "camTwo" . These work similar to camGame and such.
+- "camOne" "camTwo" "can three" . These work similar to camGame and such.
 
 These cameras are **in front** of camHUD but **behind** camOther just fyi.
 
